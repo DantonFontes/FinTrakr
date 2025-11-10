@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema principal compatível com AppCompatActivity -->
+    <style name="Theme.FinTrakr" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Personalize as cores do seu app -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+</resources>
