@@ -40,6 +40,15 @@
 
     </LinearLayout>
 
+    <!-- Spinner para filtrar transações -->
+    <Spinner
+        android:id="@+id/spinnerFilter"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:padding="8dp"/>
+
+
     <!-- RecyclerView -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvTransactions"
@@ -61,4 +70,5 @@
         android:src="@android:drawable/ic_input_add"
         android:contentDescription="Adicionar Transação"
         app:tint="#3F51B5"/>
+
 </LinearLayout>
